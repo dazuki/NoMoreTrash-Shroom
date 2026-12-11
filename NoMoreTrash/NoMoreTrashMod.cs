@@ -16,7 +16,7 @@ using Il2CppScheduleOne.Trash;
 [assembly: MelonInfo(
     typeof(NoMoreTrashMod),
     "NoMoreTrash-Shroom",
-    "1.0.9",
+    "1.0.10",
     "Voidane (Fork by dazuki)"
 )]
 [assembly: MelonGame("TVGS", "Schedule I")]
@@ -71,7 +71,7 @@ internal static class TrashItemInitializePatch
     private static bool IsLoadingSaveData()
     {
         return Singleton<LoadManager>.InstanceExists
-            && Singleton<LoadManager>.Instance.LoadStatus == LoadManager.ELoadStatus.LoadingData;
+            && Singleton<LoadManager>.Instance.LoadStatus == ELoadStatus.LoadingData;
     }
 }
 
