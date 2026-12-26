@@ -31,7 +31,7 @@
 
 ## 📥 Installation
 
-1. Ensure you have MelonLoader installed
+1. Ensure you have MelonLoader 0.7.2+ installed (0.7.3 recommended, 0.7.4+ not tested yet)
 2. Download the NoMoreTrash.dll file
 3. Place the DLL in your Schedule 1 `Mods` folder
 4. Launch the game
